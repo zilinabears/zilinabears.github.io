@@ -210,6 +210,8 @@ def main():
     out = sorted((p for p in by_id.values() if p["id"] not in hidden), key=lambda p: p["date"], reverse=True)
     save_json(INDEX, out, indent=1)
     print(f"Hotovo: {new} nových, {updated} upravených, spolu {len(out)} príspevkov.")
+    from prune_posts import prune
+    prune()
 
 
 if __name__ == "__main__":

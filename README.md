@@ -16,13 +16,14 @@ sa upravuje priamo v HTML.
 | `assets/css/style.css` | Celý vzhľad webu |
 | `assets/js/site.js` | Menu na mobile, načítanie noviniek, galéria |
 | `assets/img/hero.jpg` | Úvodná fotka (doplniť, na šírku, aspoň 1600 px) |
-| `data/posts.json` | Zoznam všetkých noviniek (generuje sa) |
+| `data/posts.json` | Zoznam noviniek, z FB a IG len posledných 100 (generuje sa) |
 | `data/posts/<id>.json` | Obsah jednotlivých noviniek (generuje sa) |
 | `data/hidden.json` | Zoznam ID príspevkov, ktoré sa na webe nemajú zobraziť |
 | `data/akcie.json` | Turnaje, zápasy a akcie |
 | `scripts/kalendar.py` | Kalendáre .ics a zoznam akcií |
 | `data/kontakt.json` | Telefónne čísla a text WhatsApp správy |
 | `scripts/build_pages.py` | Vloží rozvrh a kontakty priamo do HTML |
+| `scripts/prune_posts.py` | Zmaže staršie príspevky z FB a IG nad limit `KEEP_POSTS` (predvolene 100) aj ich fotky |
 | `scripts/fetch_social.py` | Sťahovanie z FB a IG cez Meta Graph API |
 | `scripts/backup_archive_images.py` | Jednorazová záloha fotiek zo starých článkov |
 

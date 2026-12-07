@@ -42,6 +42,10 @@ jobs:
           FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
           IG_USER_ID: ${{ vars.IG_USER_ID }}
         run: python scripts/fetch_social.py ${{ inputs.all && '--all' || '' }}
+      - name: Nechať len posledné príspevky
+        env:
+          KEEP_POSTS: ${{ vars.KEEP_POSTS }}
+        run: python scripts/prune_posts.py   # aj keď sťahovanie zlyhalo
       - name: Zostaviť články O ragby
         run: python scripts/build_content.py
       - name: Uložiť zmeny do repozitára
